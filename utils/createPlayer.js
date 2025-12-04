@@ -1,9 +1,22 @@
 import input from "analiza-sync";
 
-function createPlayer() {
+function getNamePlayer() {
   const inputname = input("enter your name: ");
-  return inputname
+  return createObjectPlayer(inputname)
 }
+
+
+
+function createObjectPlayer(name) {
+    const op = {
+        playername : name,
+        time : []
+    }    
+    return op
+}
+
+
+
 
 
 
