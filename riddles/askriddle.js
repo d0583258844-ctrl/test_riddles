@@ -1,7 +1,6 @@
 import input from "analiza-sync";
 import { riddles } from "./allR.js";
 
-let ridlleObjj = riddles;
 function askRiddle(ridlleObj) {
   let work = true;
   while (work) {
@@ -35,4 +34,4 @@ function askRiddle(ridlleObj) {
   }
 }
 
-askRiddle(ridlleObjj);
+askRiddle(riddles);
